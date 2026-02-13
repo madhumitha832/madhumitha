@@ -1,6 +1,6 @@
 class abcd {
-public static void main[ng args])
+public static void main[String args()]
 {
-system.out.intln("hello");
+System.out.intln("hello");
 }
 }
